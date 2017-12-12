@@ -4,7 +4,7 @@ We believe that SliTaz users all over the world want to share their knowledge an
 
 ## Newsletter
 
-  * [Newsletter](en/newsletter/) - The SliTaz Monthly Newsletter, news, tips and tricks.
+  * [Newsletter](Monthly-Newsletter----Issue-30) - The SliTaz Monthly Newsletter, news, tips and tricks.
 
 ## Guides
 
