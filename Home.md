@@ -2,7 +2,7 @@
 
 Please select your language:
 
-[Chinese](cn/) - [Dansk](da/) - [Deutsch](de/) - [English](en/) - [Español](es/) - [Français](fr/) -
+[Chinese](cn/) - [Dansk](da/) - [Deutsch](de/) - [English](English documentation) - [Español](es/) - [Français](fr/) -
 [Indonesian](id/) - [Italian](it/) - [Português](pt/) - [Русский](ru/) - [Română](ro/)
 
 ## About this Site
