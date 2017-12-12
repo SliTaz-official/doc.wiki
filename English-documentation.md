@@ -1,5 +1,3 @@
-# English documentation
-
 This site provides SliTaz GNU/Linux official and community documentation.
 
 We believe that SliTaz users all over the world want to share their knowledge and experiences through writing. This is an open wiki that anybody can contribute to. We are very grateful to those who want to lend a hand to make SliTaz even easier to use. Welcome!
