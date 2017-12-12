@@ -1,4 +1,3 @@
-# Monthly Newsletter - Issue 30
 Lang: [cn](cn/newsletter/) [de](de/newsletter/) [en](en/newsletter/) [es](es/newsletter/) [fr](fr/newsletter/) [ru](ru/newsletter/)
 
   * Written on 1st September 2013
