@@ -2,8 +2,8 @@
 
 Please select your language:
 
-[Chinese](cn/) - [Dansk](da/) - [Deutsch](de/) - [English](English-documentation) - [Español](es/) - [Français](fr/) -
-[Indonesian](id/) - [Italian](it/) - [Português](pt/) - [Русский](ru/) - [Română](ro/)
+[Chinese]() - [Dansk]() - [Deutsch]() - [English](English-documentation) - [Español]() - [Français]() -
+[Indonesian]() - [Italian]() - [Português]() - [Русский]() - [Română]()
 
 ## About this Site
 
